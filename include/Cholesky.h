@@ -1,8 +1,18 @@
-//
-// Created by Phan Tung Bui on 2026-04-07.
-//
+#pragma once
+#include "../include/matrix.h"
 
-#ifndef C___CHOLESKY_H
-#define C___CHOLESKY_H
+class Cholesky {
+private:
+    Matrix L;
 
-#endif //C___CHOLESKY_H
+public:
+    Cholesky();
+    Matrix doCholesky(Matrix m);
+    void print();
+
+
+
+
+
+
+};
